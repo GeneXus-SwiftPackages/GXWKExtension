@@ -10,8 +10,8 @@ let package = Package(
 			targets: ["GXWKExtensionWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.1.0-beta.17"),
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXUIApplication.git", exact: "5.1.0-beta.17")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.1.0-beta.18"),
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXUIApplication.git", exact: "5.1.0-beta.18")
 	],
 	targets: [
 		.target(name: "GXWKExtensionWrapper",
@@ -23,8 +23,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXWKExtension",
-			url: "https://pkgs.genexus.dev/iOS/beta/GXWKExtension-5.1.0-beta.17.xcframework.zip",
-			checksum: "255d71a8af227aff14dac71042217929d7558b44316fa86bf93d3ee934a63aeb"
+			url: "https://pkgs.genexus.dev/iOS/beta/GXWKExtension-5.1.0-beta.18.xcframework.zip",
+			checksum: "24d5b74df6382bfeeae7806f996043a1e5e40d49ee6cb09d6999ddd6e79a5e89"
 		)
 	]
 )
